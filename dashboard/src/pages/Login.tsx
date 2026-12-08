@@ -113,7 +113,7 @@ export function Login({ onLogin }: LoginProps) {
 
         <p className="login-help">
           {t('login.help')}{' '}
-          <a href="https://docs.open-wa.org" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/916396518336" target="_blank" rel="noopener noreferrer">
             {t('login.viewDocs')}
           </a>
         </p>
